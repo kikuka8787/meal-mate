@@ -1,5 +1,5 @@
 {
-  "name": "학교 급식 및 알러지 관리",
+  "name": "미역국반 점심 + 알러지",
   "description": "학교 급식 정보를 조회하고 학생의 알러지 정보와 대조하여 안전한 급식을 관리하는 서비스입니다.",
   "requestFramePermissions": [],
   "majorCapabilities": [

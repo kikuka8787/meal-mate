@@ -428,11 +428,11 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
           <div className="flex items-center space-x-4">
             <div className="w-12 h-12 bg-vibrant-coral rounded-2xl flex items-center justify-center shadow-lg transform -rotate-2">
-              <span className="text-white text-2xl font-black">S</span>
+              <span className="text-white text-2xl font-black">M</span>
             </div>
             <div>
               <h1 className="font-display font-black text-xl sm:text-2xl tracking-tight text-vibrant-dark">
-                식단조절 고수 <span className="text-vibrant-coral">MEAL MATE</span>
+                미역국반 점심 <span className="text-vibrant-coral">+ 알러지</span>
               </h1>
               <p className="text-[10px] font-bold text-slate-400 uppercase tracking-widest leading-none mt-0.5">
                 School Nutrition Intelligence System
